@@ -1,0 +1,10 @@
+{
+  "name": "ticket-bot",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "commonjs",
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "discord-html-transcripts": "^3.0.1"
+  }
+}
